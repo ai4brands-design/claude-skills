@@ -3,7 +3,7 @@
 GitHub org: https://github.com/ai4brands-design
 Repo: https://github.com/ai4brands-design/claude-skills
 
-## Skills (758 celkem)
+## Skills (760 celkem)
 
 - 3d-web-experience
 - SPDD
@@ -224,6 +224,7 @@ Repo: https://github.com/ai4brands-design/claude-skills
 - design-md
 - design-orchestration
 - design-system-starter
+- dev-agent-stack
 - devops-troubleshooter
 - discord-automation
 - discord-bot-architect
@@ -298,6 +299,7 @@ Repo: https://github.com/ai4brands-design/claude-skills
 - freshdesk-automation
 - freshservice-automation
 - frontend-design
+- frontend-design-stack
 - frontend-dev-guidelines
 - frontend-developer
 - frontend-mobile-development-component-scaffold
