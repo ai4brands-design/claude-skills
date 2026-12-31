@@ -487,6 +487,7 @@ Repo: https://github.com/ai4brands-design/claude-skills
 - observability-monitoring-slo-implement
 - observe-whatsapp
 - obsidian-clipper-template-creator
+- obsidian-kepano-method
 - on-call-handoff-patterns
 - onboarding-cro
 - one-drive-automation
