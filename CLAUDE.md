@@ -733,6 +733,7 @@ Repo: https://github.com/ai4brands-design/claude-skills
 - vercel-react-patterns
 - verification-before-completion
 - vexor
+- video-agent-stack
 - viral-generator-builder
 - visual-design-foundations
 - voice-agents
