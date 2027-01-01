@@ -191,6 +191,7 @@ Repo: https://github.com/ai4brands-design/claude-skills
 - create-pr
 - crewai
 - csharp-pro
+- cuda-video-movieroll
 - culture-index
 - customer-support
 - daily-news-report
