@@ -1,11 +1,11 @@
 ---
 name: video-agent-stack
-description: Use to make, edit, clip, caption, remake or analyse video with an agent. Routes to ffmpeg-skill, HyperFrames, video-use, rea-video, AutoClip, brag, video-shotcraft, Lemo-Opuscar, OpenMontage or OpenMotion. Triggers - "udělej video", "sestříhej", "titulky", "reels", "launch video", "klipy z podcastu", "rozeber video", "aftermovie".
+description: Use to make, edit, clip, caption, remake or analyse video with an agent. Routes to ffmpeg-skill, HyperFrames, video-use, rea-video, AutoClip, brag, video-shotcraft, Lemo-Opuscar, explainer-video, OpenMontage or OpenMotion. Triggers - "udělej video", "sestříhej", "titulky", "reels", "launch video", "klipy z podcastu", "rozeber video", "vysvětlující video", "aftermovie".
 ---
 
 # Video agent stack
 
-Own summary of ten third-party repos, read 2026-12-31 from the commits below. The tools were NOT test-run. Read the upstream SKILL.md before relying on details. If a tool is not installed, say so and give its install command; ask before installing.
+Own summary of eleven third-party repos, read 2026-12-31 (explainer-video 2027-01-01) from the commits below. The tools were NOT test-run. Read the upstream SKILL.md before relying on details. If a tool is not installed, say so and give its install command; ask before installing.
 
 ## 1. Route by job (pick ONE tool, not a chain)
 
@@ -18,6 +18,7 @@ Own summary of ten third-party repos, read 2026-12-31 from the commits below. Th
 | Motion graphics, title cards, explainer, templated batch | **HyperFrames** | HTML to deterministic MP4, editable |
 | 15-25 s launch video of an app or website | **brag** | Reads the project, writes share copy too |
 | Cinematic product film from real UI pages | **video-shotcraft** | Shot cards and a full template, on Remotion |
+| Narrated explainer, documentary or 3D topic video, 16:9 or 9:16 | **explainer-video** | 133 code-drawn templates with voice, captions and sound |
 | Short film in a distinct art style, all in code | **Lemo-Opuscar** | About 99 styles |
 | Full production with research, script, voice, stock or generated footage | **OpenMontage** | Pipelines with approval gates and cost choice |
 | "How was this video made?", is it AI, how to remake it | **rea-video** | Shot-by-shot breakdown with evidence |
@@ -51,6 +52,9 @@ npx skills add zhouxiaoka/autoclip           # agent skill; CLI/MCP: uvx autocli
 
 npx skills add https://github.com/latent-spaces/brag --skill brag
 npx skills add Vincentwei1021/video-shotcraft
+
+pip3 install edge-tts                       # explainer-video: voice; also needs Node, FFmpeg, Chrome
+npx skills add doorlessai/explainer-video    # engine is over 400 MB
 
 claude plugin marketplace add lemomo-ai/lemo-opuscar
 claude plugin install lemo-opuscar@lemolab
@@ -111,6 +115,7 @@ rea-video summary out/ref/breakdown.json
 | brag | MIT | Output is public by design: no client data or keys in the frame |
 | video-shotcraft | Apache-2.0 | Built on Remotion, where larger companies need a paid licence. Docs are in Chinese |
 | Lemo-Opuscar | Code MIT, docs CC BY-NC | Films you make are yours, commercial too. Do not resell or build a product on the docs |
+| explainer-video | MIT | Voice text goes to Microsoft through unofficial `edge-tts`. Pass a Czech voice yourself, e.g. `--voice cs-CZ-AntoninNeural`; if the service fails, an English offline voice is used. Take the style only, never a channel's logo, characters or name |
 | OpenMontage | AGPL-3.0 | Do not embed in a closed product or hosted service without legal review |
 | OpenMotion | Apache-2.0 | Default path is their cloud; OAuth grants access to projects in the workspace |
 
@@ -138,5 +143,6 @@ Deliver the file path, length, size and format, what was checked, and one next s
 | nexu-io/openmotion | 7390abc |
 | JuneYaooo/rea-video | 52d2e0a |
 | kajisho5/ffmpeg-skill | dc7ad18 |
+| doorlessai/explainer-video | ec2b640 |
 
 Read: main README sections and the main SKILL.md of each, partly truncated for the longest ones. Not read: the full reference folders, the individual OpenMontage pipelines, the OpenMotion template library.
